@@ -1,0 +1,72 @@
+/* App.css - Professional Styling */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f7fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+}
+
+.presentation-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.slide {
+  text-align: center;
+  padding: 40px;
+}
+
+.slide-title {
+  font-size: 2.5em;
+  color: #007bff; /* Professional blue */
+  margin-bottom: 20px;
+}
+
+.slide-content {
+  font-size: 1.2em;
+  line-height: 1.6;
+}
+
+.slide-content ul, .slide-content ol {
+  text-align: left;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.slide-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.navigation button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.navigation button:hover {
+  background-color: #0056b3;
+}
+
+.navigation button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
